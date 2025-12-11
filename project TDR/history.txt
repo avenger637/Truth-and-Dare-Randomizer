@@ -1,0 +1,17 @@
+T 34 What is your worst purchase ever? 2 jatt
+D 30 Try to whistle. 0 ali
+T 4 What makes you really happy? 1 aswad
+D 16 Talk like a baby for 1 minute. 0 ali
+D 27 Do your best superhero pose. 2 jatt
+T 24 What is something you can’t live without? 1 aswad jatt
+T 19 What lie do you tell most often? 1 aswad jatt
+D 6 Talk in a funny accent for 2 rounds. 0 ali aswad
+T 14 What is a talent you wish you had? 2 jatt ali
+D 28 Make a funny face for 20 seconds. 0 ali aswad
+T 21 What is your biggest achievement? 2 jatt ali
+D 14 Try to lick your elbow. 1 aswad jatt
+T 41 What is something weird you like? 0 ali aswad
+D 15 Act like a robot. 2 jatt ali
+T 40 Have you ever stalked someone online? 1 aswad jatt
+D 29 Pretend to cry loudly. 0 ali aswad
+T 26 If you could change one thing about your past, what would it be? 2 jatt ali
